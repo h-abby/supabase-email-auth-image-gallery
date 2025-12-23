@@ -1,0 +1,114 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: #e6e6e6;
+  color: rgba(49, 49, 49, 0.87);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.wrapper {
+  height: 100vh;
+  display: grid;
+  justify-content: center;
+  align-content: start;
+  row-gap: 1rem;
+}
+.form-container {
+  width: 20rem;
+  background-color: #fff;
+  border-radius: 0.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding: 1.5rem;
+  margin-top: 4rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  outline: 2px solid rgba(49, 49, 49, 0.87); 
+  outline-offset: -10px;
+}
+.wrapper form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.wrapper h2 {
+  margin: 0;
+  text-align: center;
+  line-height: 1;
+  font-weight: 400;
+}
+.wrapper p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+.wrapper input {
+  padding: 0.5rem;
+}
+button {
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  color: #fff;
+  display: block;
+}
+button:hover {
+  border-color: #646cff;
+}
+.images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border: 1px solid #cccccc;
+  padding: 0.5rem;
+}
+.card {
+  padding: 0.3rem 1rem;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  width: 9.4rem;
+}
+.img-cont {
+  width: 100%;
+  height: 70%;
+  margin-bottom: 0.4rem;
+}
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+input::file-selector-button {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  /* Add more styles as needed */
+}
+
+input[type='file'] {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 8px;
+  /* You can change text color but little else */
+  color: #333;
+}
+.card .delete-btn {
+  background-color: rgb(133, 2, 2);
+  font-size: 0.8rem;
+  margin: 0 auto;
+}
+.sign-out-btn {
+  justify-self: center;
+}
